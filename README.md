@@ -54,4 +54,3 @@ You can edit the project using:
 
 ## Support
 For questions or support, please open an issue in this repository.
- 
